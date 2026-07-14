@@ -286,6 +286,30 @@
     .compare-panel + .compare-panel{border-left:none; border-top:1px solid var(--line);}
   }
 
+  .archive-strip{
+    margin-bottom:64px;
+  }
+  .archive-strip .archive-label{
+    font-size:0.72rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    font-weight:600;
+    color:var(--graphite);
+    margin-bottom:18px;
+  }
+  .archive-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .archive-grid .photo{aspect-ratio:3/4; background:var(--paper);}
+  .archive-grid .photo img{filter:grayscale(100%) contrast(1.1) brightness(1.02);}
+  @media (max-width:640px){
+    .archive-grid{grid-template-columns:repeat(2,1fr);}
+  }
+
   .historia-text{
     display:grid;
     grid-template-columns:0.9fr 1.1fr;
@@ -553,6 +577,15 @@
       </div>
     </div>
 
+    <div class="archive-strip">
+      <div class="archive-label">Archivo — el proceso, sin editar</div>
+      <div class="archive-grid">
+        <div class="photo"><img src="images/archive-2.jpg" alt="Fotografía de archivo de una etapa difícil del proceso"></div>
+        <div class="photo"><img src="images/archive-1.jpg" alt="Fotografía de archivo, antes de empezar a cambiar de rumbo"></div>
+        <div class="photo"><img src="images/before-gym.jpg" alt="Fotografía de archivo, primeros pasos en el gimnasio"></div>
+      </div>
+    </div>
+
     <div class="historia-text">
       <div>
         <blockquote>Decidí cambiar mi mentalidad, construir disciplina y convertirme en la persona que hoy soy.</blockquote>
@@ -614,7 +647,7 @@
         <h3>Coaching Personalizado — 1 mes</h3>
         <div class="price">A medida</div>
         <p class="desc">Si realmente estás comprometido con cambiar tu vida, este programa es para ti. Un mes de trabajo directo conmigo para fortalecer tu mentalidad, construir disciplina y desarrollar hábitos que transformen tu vida desde la raíz.</p>
-        <a href="https://wa.me/+34607474108" class="btn primary" target="_blank" rel="noopener">Aplicar por WhatsApp</a>
+        <a href="https://wa.me/00000000000" class="btn primary" target="_blank" rel="noopener">Aplicar por WhatsApp</a>
       </div>
 
       <div class="plan">
@@ -644,7 +677,7 @@
       <span class="eyebrow">Última decisión</span>
       <h2>No necesitas otro lunes. Necesitas una decisión.</h2>
       <p>Dentro de un año seguirás teniendo dos opciones: seguir viviendo la misma historia, o mirar atrás y agradecer el día en que decidiste cambiar tu vida.</p>
-      <a href="https://wa.me/+34607474108" class="btn accent" target="_blank" rel="noopener">Empezar ahora</a>
+      <a href="https://wa.me/00000000000" class="btn accent" target="_blank" rel="noopener">Empezar ahora</a>
     </div>
   </div>
 </section>
