@@ -168,16 +168,20 @@
     padding-top:64px;
   }
   .hero-grid{
+    max-width:1180px;
+    margin:0 auto;
+    padding:0 32px;
     display:grid;
     grid-template-columns:1.05fr 0.95fr;
+    gap:56px;
     align-items:stretch;
-    min-height:640px;
+    min-height:600px;
   }
   .hero-copy{
     display:flex;
     flex-direction:column;
     justify-content:center;
-    padding:60px 0 60px 0;
+    padding:60px 0;
   }
   .hero-copy .eyebrow{margin-bottom:26px;}
   .hero-copy h1{
@@ -210,7 +214,7 @@
     font-weight:600;
   }
   @media (max-width:900px){
-    .hero-grid{grid-template-columns:1fr;}
+    .hero-grid{grid-template-columns:1fr; padding:0 32px;}
     .hero-photo{min-height:420px; order:-1;}
     .hero-copy{padding:44px 0;}
   }
@@ -306,6 +310,13 @@
   }
   .archive-grid .photo{aspect-ratio:3/4; background:var(--paper);}
   .archive-grid .photo img{filter:grayscale(100%) contrast(1.1) brightness(1.02);}
+  .archive-caption{
+    margin-top:18px;
+    font-size:0.88rem;
+    color:var(--graphite);
+    line-height:1.6;
+    max-width:56ch;
+  }
   @media (max-width:640px){
     .archive-grid{grid-template-columns:repeat(2,1fr);}
   }
@@ -519,18 +530,16 @@
 
 <section class="hero">
   <div class="hero-grid">
-    <div class="wrap" style="display:contents;">
-      <div class="hero-copy wrap" style="padding-right:60px;">
-        <span class="eyebrow">Coaching de transformación personal</span>
-        <h1>La vida que quieres empieza con una decisión.</h1>
-        <p class="lede">
-          No importa cuántas veces hayas caído.
-          <strong>Lo que realmente importa es la decisión que tomes hoy.</strong>
-        </p>
-        <div class="hero-ctas">
-          <a href="#niveles" class="btn primary">Reservar sesión estratégica</a>
-          <a href="#historia" class="text-link">Ver la transformación ↓</a>
-        </div>
+    <div class="hero-copy">
+      <span class="eyebrow">Coaching de transformación personal</span>
+      <h1>La vida que quieres empieza con una decisión.</h1>
+      <p class="lede">
+        No importa cuántas veces hayas caído.
+        <strong>Lo que realmente importa es la decisión que tomes hoy.</strong>
+      </p>
+      <div class="hero-ctas">
+        <a href="#niveles" class="btn primary">Reservar sesión estratégica</a>
+        <a href="#historia" class="text-link">Ver la transformación ↓</a>
       </div>
     </div>
     <div class="hero-photo photo">
@@ -578,12 +587,13 @@
     </div>
 
     <div class="archive-strip">
-      <div class="archive-label">Archivo — el proceso, sin editar</div>
+      <div class="archive-label">Antes de las drogas — hoy con disciplina</div>
       <div class="archive-grid">
-        <div class="photo"><img src="images/archive-2.jpg" alt="Fotografía de archivo de una etapa difícil del proceso"></div>
-        <div class="photo"><img src="images/archive-1.jpg" alt="Fotografía de archivo, antes de empezar a cambiar de rumbo"></div>
+        <div class="photo"><img src="images/archive-2.jpg" alt="Fotografía de archivo, en plena etapa de adicción"></div>
+        <div class="photo"><img src="images/archive-1.jpg" alt="Fotografía de archivo, sin dirección, antes de decidir cambiar"></div>
         <div class="photo"><img src="images/before-gym.jpg" alt="Fotografía de archivo, primeros pasos en el gimnasio"></div>
       </div>
+      <p class="archive-caption">Así estaba yo, atrapado en las drogas y sin rumbo. Lo que ves arriba, en la comparación 01 / 02, es lo que ha cambiado la disciplina — sin filtros, sin editar.</p>
     </div>
 
     <div class="historia-text">
